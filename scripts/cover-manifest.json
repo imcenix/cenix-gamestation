@@ -3403,5 +3403,45 @@
   {
     "path": "assets/news/resident-evil-veronica-mua-thu-2027/cover.jpg",
     "url": "https://cdn.mos.cms.futurecdn.net/2cC8qvNvG4R82eCGMx6iqZ-1600-80.png"
+  },
+  {
+    "path": "assets/news/witcher-4-ciri-choi-nhieu-kieu-nhu-cyberpunk/cover.jpg",
+    "url": "https://cdn.mos.cms.futurecdn.net/D6fcS3BVEv8tL3xkLXtkeP-1920-80.jpg"
+  },
+  {
+    "path": "assets/news/cd-projekt-ai-noi-dung-van-do-nguoi-lam/cover.jpg",
+    "url": "https://cdn.mos.cms.futurecdn.net/69FAzum5KPHLTGYbwUciL3-1280-80.jpg"
+  },
+  {
+    "path": "assets/news/cyberpunk-2077-ghi-ten-18-modder-vao-credits/cover.jpg",
+    "url": "https://cdn.mos.cms.futurecdn.net/E8bY4gZmrGBt6YyBv7f8wc-1992-80.jpg"
+  },
+  {
+    "path": "assets/news/bioshock-remake-hoi-ken-levine-dieu-tiec-nuoi/cover.jpg",
+    "url": "https://cdn.mos.cms.futurecdn.net/8pNgFy5D7EwxPoGj2YTirY-1920-80.jpg"
+  },
+  {
+    "path": "assets/news/undead-labs-mua-he-chup-dao-roi/cover.jpg",
+    "url": "https://cdn.mos.cms.futurecdn.net/QRtkHyqE2jDm6nwbNrUkbV-1613-80.jpg"
+  },
+  {
+    "path": "assets/news/deadlock-giang-sinh-tang-than-cho-nguoi-toxic/cover.jpg",
+    "page": "https://www.pcgamer.com/games/moba/valve-is-giving-coal-to-toxic-players-for-deadlocks-christmas-update-santas-gifts-only-come-to-those-who-wound-up-on-the-nice-list/"
+  },
+  {
+    "path": "assets/news/kotor-remake-bi-lo-pha-man-chot-tga-2026/cover.jpg",
+    "page": "https://www.gamesradar.com/games/rpg/looks-like-the-game-awards-finale-plans-were-messed-up-by-xbox-leaking-star-wars-knights-of-the-old-republic-remake-trailer/"
+  },
+  {
+    "path": "assets/news/capcom-trang-tay-tga-2026-du-13-de-cu/cover.jpg",
+    "page": "https://www.gamesradar.com/games/resident-evil/after-a-year-of-non-stop-hits-for-capcom-the-publisher-went-home-empty-handed-at-the-game-awards-despite-13-nominations-between-resident-evil-requiem-pragmata-and-more/"
+  },
+  {
+    "path": "assets/news/monster-hunter-wilds-ascendance-open-beta-tga/cover.jpg",
+    "page": "https://www.gamesradar.com/games/monster-hunter/monster-hunter-wilds-ascendance-open-beta-test-shadow-drops-at-the-game-awards-capcom-opens-the-gates-ahead-of-dlcs-2027-release/"
+  },
+  {
+    "path": "assets/news/exodus-buon-vi-bioware-nhung-coi-la-co-hoi/cover.jpg",
+    "url": "https://cdn.mos.cms.futurecdn.net/aSASjp7mnwjmMinZhFEuBc-1920-80.jpg"
   }
 ]
